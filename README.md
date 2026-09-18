@@ -7,7 +7,7 @@
 ### 👨‍💻 About Me
 - Frontend Developer with **3+ years** of experience  
 - Currently based in **Budapest** 🇭🇺  
-- Working at **Smart EK**  
+- Working at **SOMNIUM LLP**  
 - Passionate about building modern, scalable UI with React & Next.js
 
 ---
